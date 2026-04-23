@@ -1,0 +1,296 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{7EC80EC3-610E-4EB7-A72D-94EE1CAB8FA6}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>Asproto</RootNamespace>
+    <AssemblyName>Asproto</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Admin Forms\AddorEditUser.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Admin Forms\AddorEditUser.Designer.cs">
+      <DependentUpon>AddorEditUser.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Admin Forms\AdminPage.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Admin Forms\AdminPage.Designer.cs">
+      <DependentUpon>AdminPage.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Admin Forms\ManageUsersForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Admin Forms\ManageUsersForm.Designer.cs">
+      <DependentUpon>ManageUsersForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Admin Forms\SalesAnalytics.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Admin Forms\SalesAnalytics.Designer.cs">
+      <DependentUpon>SalesAnalytics.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Admin Forms\E-walletAnalytics.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Admin Forms\E-walletAnalytics.Designer.cs">
+      <DependentUpon>E-walletAnalytics.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Admin Classes\EwalletReportManager.cs" />
+    <Compile Include="General Forms\CustomerRegisterForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="General Forms\CustomerRegisterForm.Designer.cs">
+      <DependentUpon>CustomerRegisterForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Manager Forms\APPROVEREJECTREFUND.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Manager Forms\APPROVEREJECTREFUND.Designer.cs">
+      <DependentUpon>APPROVEREJECTREFUND.cs</DependentUpon>
+    </Compile>
+    <Compile Include="chef form\AddOrEditMenuItemForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="chef form\AddOrEditMenuItemForm.Designer.cs">
+      <DependentUpon>AddOrEditMenuItemForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="chef form\ChefOrderManager.cs" />
+    <Compile Include="chef form\ChefPage.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="chef form\ChefPage.Designer.cs">
+      <DependentUpon>ChefPage.cs</DependentUpon>
+    </Compile>
+    <Compile Include="chef form\ChefViewOrderForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="chef form\ChefViewOrderForm.Designer.cs">
+      <DependentUpon>ChefViewOrderForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="chef form\ManageMenuForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="chef form\ManageMenuForm.Designer.cs">
+      <DependentUpon>ManageMenuForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Customer Forms\CustomerPage.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Customer Forms\CustomerPage.Designer.cs">
+      <DependentUpon>CustomerPage.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Customer Forms\CustomerTopup.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Customer Forms\CustomerTopup.Designer.cs">
+      <DependentUpon>CustomerTopup.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Manager Forms\FEEDBACKGEN.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Manager Forms\FEEDBACKGEN.Designer.cs">
+      <DependentUpon>FEEDBACKGEN.cs</DependentUpon>
+    </Compile>
+    <Compile Include="General Classes\DBHelper.cs" />
+    <Compile Include="Customer class\CustomerFeedbackManager.cs" />
+    <Compile Include="ManagerXCustomer\EWalletHelper.cs" />
+    <Compile Include="Manager Classes\FeedbackManager.cs" />
+    <Compile Include="General Forms\Login.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="General Forms\Login.Designer.cs">
+      <DependentUpon>Login.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Manager Forms\ManagerPage.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Manager Forms\ManagerPage.Designer.cs">
+      <DependentUpon>ManagerPage.cs</DependentUpon>
+    </Compile>
+    <Compile Include="General Classes\ProfileManager.cs" />
+    <Compile Include="ChefxCustomer\MenuItemModel.cs" />
+    <Compile Include="ChefxCustomer\MenuManager.cs" />
+    <Compile Include="Customer Forms\RefundStatus.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Customer Forms\RefundStatus.Designer.cs">
+      <DependentUpon>RefundStatus.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ManagerXCustomer\RefundStatusManager.cs" />
+    <Compile Include="Customer Forms\MenuPage.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Customer Forms\MenuPage.Designer.cs">
+      <DependentUpon>MenuPage.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Manager Classes\RefundManager.cs" />
+    <Compile Include="Customer Forms\SendFeedbackForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Customer Forms\SendFeedbackForm.Designer.cs">
+      <DependentUpon>SendFeedbackForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Manager Forms\TopUpEwallet.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Manager Forms\TopUpEwallet.Designer.cs">
+      <DependentUpon>TopUpEwallet.cs</DependentUpon>
+    </Compile>
+    <Compile Include="General Classes\SessionManager.cs" />
+    <Compile Include="General Forms\UPDATEPROFILE.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="General Forms\UPDATEPROFILE.Designer.cs">
+      <DependentUpon>UPDATEPROFILE.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Customer Forms\ViewOrderStatus.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Customer Forms\ViewOrderStatus.Designer.cs">
+      <DependentUpon>ViewOrderStatus.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Customer class\ViewOrderStatusManager.cs" />
+    <Compile Include="Admin Classes\UserManager.cs" />
+    <Compile Include="Admin Classes\User.cs" />
+    <Compile Include="Admin Classes\SalesReportManager.cs" />
+    <Compile Include="General Classes\RegistrationManager.cs" />
+    <EmbeddedResource Include="Admin Forms\AddorEditUser.resx">
+      <DependentUpon>AddorEditUser.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Admin Forms\AdminPage.resx">
+      <DependentUpon>AdminPage.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Admin Forms\ManageUsersForm.resx">
+      <DependentUpon>ManageUsersForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Admin Forms\SalesAnalytics.resx">
+      <DependentUpon>SalesAnalytics.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Admin Forms\E-walletAnalytics.resx">
+      <DependentUpon>E-walletAnalytics.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="General Forms\CustomerRegisterForm.resx">
+      <DependentUpon>CustomerRegisterForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Manager Forms\APPROVEREJECTREFUND.resx">
+      <DependentUpon>APPROVEREJECTREFUND.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="chef form\AddOrEditMenuItemForm.resx">
+      <DependentUpon>AddOrEditMenuItemForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="chef form\ChefPage.resx">
+      <DependentUpon>ChefPage.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="chef form\ChefViewOrderForm.resx">
+      <DependentUpon>ChefViewOrderForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="chef form\ManageMenuForm.resx">
+      <DependentUpon>ManageMenuForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Customer Forms\CustomerPage.resx">
+      <DependentUpon>CustomerPage.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Customer Forms\CustomerTopup.resx">
+      <DependentUpon>CustomerTopup.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Manager Forms\FEEDBACKGEN.resx">
+      <DependentUpon>FEEDBACKGEN.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="General Forms\Login.resx">
+      <DependentUpon>Login.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Manager Forms\ManagerPage.resx">
+      <DependentUpon>ManagerPage.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Customer Forms\RefundStatus.resx">
+      <DependentUpon>RefundStatus.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Customer Forms\MenuPage.resx">
+      <DependentUpon>MenuPage.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="Customer Forms\SendFeedbackForm.resx">
+      <DependentUpon>SendFeedbackForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Manager Forms\TopUpEwallet.resx">
+      <DependentUpon>TopUpEwallet.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="General Forms\UPDATEPROFILE.resx">
+      <DependentUpon>UPDATEPROFILE.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Customer Forms\ViewOrderStatus.resx">
+      <DependentUpon>ViewOrderStatus.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <None Include="Resources\bgimage1.jpg" />
+    <None Include="Resources\bgimage.jpg" />
+    <None Include="Resources\sedapmakanLOGO.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
